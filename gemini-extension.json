@@ -1,0 +1,6 @@
+{
+  "name": "aglit",
+  "version": "1.0.0",
+  "description": "Remote control for your Mac and Windows computers. Installs the Aglit CLI, which grants browser and desktop control, then you control one or many computers from the Aglit Console or the mobile app.",
+  "contextFileName": "skills/aglit/SKILL.md"
+}

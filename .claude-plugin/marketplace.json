@@ -1,0 +1,19 @@
+{
+  "name": "aglit-skill",
+  "owner": {
+    "name": "Aglit",
+    "url": "https://aglit.ai"
+  },
+  "metadata": {
+    "description": "The Aglit skill: remote control for your Mac and Windows computers."
+  },
+  "plugins": [
+    {
+      "name": "aglit",
+      "source": "./",
+      "description": "Remote control for your Mac and Windows computers. Installs the Aglit CLI, which grants browser and desktop control, then you control one or many computers from the Aglit Console or the mobile app.",
+      "category": "productivity",
+      "homepage": "https://aglit.ai"
+    }
+  ]
+}

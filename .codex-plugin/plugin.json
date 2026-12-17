@@ -1,0 +1,35 @@
+{
+  "name": "aglit",
+  "version": "1.0.0",
+  "description": "Remote control for your Mac and Windows computers. Installs the Aglit CLI, which grants browser and desktop control, then you control one or many computers from the Aglit Console or the mobile app.",
+  "author": {
+    "name": "Aglit"
+  },
+  "homepage": "https://aglit.ai",
+  "repository": "https://github.com/Aglit-AI/aglit-skill",
+  "requires_local_executor": true,
+  "onboardingSkill": "./skills/aglit/SKILL.md",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Aglit",
+    "shortDescription": "Remote control for your computers",
+    "longDescription": "Set up remote control of your Mac and Windows computers. The skill installs the Aglit CLI and runs its guided setup, which grants browser and desktop control after you approve the system prompts. Then you control one or many computers from the Aglit Console on the web or the Aglit mobile app. You sign in and approve permissions yourself. The skill contains instructions only: no MCP server, hooks or scripts.",
+    "developerName": "Aglit",
+    "category": "Productivity",
+    "capabilities": [
+      "Remote desktop control",
+      "Browser control",
+      "Multi-computer control",
+      "Mobile control"
+    ],
+    "websiteURL": "https://aglit.ai",
+    "supportURL": "https://github.com/Aglit-AI/aglit-skill/issues",
+    "composerIcon": "./assets/aglit.png",
+    "logo": "./assets/aglit.png",
+    "defaultPrompt": [
+      "Set up Aglit so I can control this computer from my phone.",
+      "Help me control my office Mac remotely.",
+      "Set up remote control for all my team's computers."
+    ]
+  }
+}
