@@ -16,5 +16,10 @@
     "aglit console",
     "aglit cli"
   ],
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "displayName": "Aglit",
+  "privacyPolicyUrl": "https://aglit.ai/privacy/",
+  "termsOfServiceUrl": "https://aglit.ai/terms/",
+  "supportUrl": "https://github.com/Aglit-AI/aglit-skill/issues",
+  "documentationUrl": "https://aglit.ai/docs/"
 }
